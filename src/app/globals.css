@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --font-sans: var(--font-inter), sans-serif;
+  --radius-xl: var(--radius);
+  --radius-2xl: calc(var(--radius) + 0.5rem);
+  --color-indigo-50: #eef2ff;
+  --color-indigo-100: #e0e7ff;
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+}
+
+@layer base {
+  :root {
+    --background: #f8fafc; /* slate-50 */
+    --foreground: #0f172a; /* slate-900 */
+    --primary: #6366f1; /* indigo-500 */
+    --primary-foreground: #ffffff;
+    --muted: #f1f5f9; /* slate-100 */
+    --muted-foreground: #64748b; /* slate-500 */
+    --border: #e2e8f0; /* slate-200 */
+    --card: #ffffff;
+    --card-foreground: #0f172a;
+    --radius: 1rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: #0f172a; /* slate-900 */
+      --foreground: #f8fafc; /* slate-50 */
+      --primary: #818cf8; /* indigo-400 */
+      --primary-foreground: #ffffff;
+      --muted: #1e293b; /* slate-800 */
+      --muted-foreground: #94a3b8; /* slate-400 */
+      --border: #334155; /* slate-700 */
+      --card: #1e293b;
+      --card-foreground: #f8fafc;
+    }
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+}
